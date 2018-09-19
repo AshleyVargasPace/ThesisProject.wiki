@@ -19,3 +19,9 @@
 
 
 ***
+
+### Design
+* [Original Planning sketch](https://orig00.deviantart.net/d45b/f/2018/256/0/4/gamesketch_by_san_ta-dcmrhbb.png)
+
+
+***
