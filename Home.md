@@ -1,16 +1,16 @@
-##  App Name: 
+###  App Name: 
 [To be determined]
 
 
 ***
 
 
-## Description:
+### Description:
 
 
 ***
 
-## Thesis Proposal: 
+### Thesis Proposal: 
 
 
 ***
