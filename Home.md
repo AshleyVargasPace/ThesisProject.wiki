@@ -1,5 +1,5 @@
 ###  App Name 
-[To be determined]
+Mira's Exorcism Exercise
 
 
 ***
