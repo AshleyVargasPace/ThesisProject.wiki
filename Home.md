@@ -34,3 +34,7 @@ Mira's Exorcism Exercise
 ***
 
 ### Tools
+
+* [Game Maker Studio 1.4](https://www.yoyogames.com/gamemaker)
+* [Paint Tool Sai 2](https://www.systemax.jp/en/sai/)
+* [Photoshop CS6](https://www.adobe.com/products/photoshop.html)
