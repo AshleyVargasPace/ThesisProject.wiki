@@ -32,6 +32,17 @@ Mira's Exorcism Exercise
 
 
 ***
+### Sprint 1 (9/21/18 - 10/5/18) 
+
+**Sprint Goals**
+* US1 - Mock Controls
+* US2 - Title Screen
+* US3 - Main Menu
+* US4 - Story Menu
+* US5 - Score Menu
+
+
+***
 
 ### Tools
 
