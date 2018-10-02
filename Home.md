@@ -28,7 +28,7 @@ Mira's Exorcism Exercise
 ***
 
 ### Content
-* Artwork
+* [Artwork](https://github.com/AshleyVargasPace/ThesisProject/tree/master/Artwork)
 
 
 ***
