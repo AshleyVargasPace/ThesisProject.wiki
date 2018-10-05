@@ -8,6 +8,7 @@ Mira's Exorcism Exercise
 
 ### Description
 
+Discover the story of Mira and her after school activities in this classic sidescroller platformer game.  
 
 ***
 
