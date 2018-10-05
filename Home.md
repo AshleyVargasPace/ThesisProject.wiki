@@ -43,7 +43,7 @@ Discover the story of Mira and her after school activities in this classic sides
 * US5 - Score Menu
 
 **Sprint Meetings**
-* 
+* [Daily Scrum](https://github.com/AshleyVargasPace/ThesisProject/wiki/Sprint-1-Daily-Scrums)
 
 ***
 
