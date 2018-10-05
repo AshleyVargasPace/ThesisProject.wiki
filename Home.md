@@ -33,7 +33,7 @@ Discover the story of Mira and her after school activities in this classic sides
 
 
 ***
-### Sprint 1 (9/21/18 - 10/5/18) 
+### Sprint 1 (9/21/18 - 10/10/18) 
 
 **Sprint Goals**
 * US1 - Mock Controls
