@@ -1,3 +1,14 @@
+### 10/5/18
+What I accomplished:
+* Got basic menus of Score Attack and Chapter Select
+
+What will I do:
+* Make the art for the menu
+
+Obstacles:
+* I have to finish up all the menus before moving on to the next section.
+
+***
 ### 10/2/18
 What I accomplished:
 * Finally got the menu to work!
