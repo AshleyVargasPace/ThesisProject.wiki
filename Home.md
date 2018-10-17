@@ -41,14 +41,15 @@ Discover the story of Mira and her after school activities in this classic sides
 * US3 - Main Menu
 * US4 - Story Menu
 * US5 - Score Menu
+* US13 - Multi-touch
 
 **Sprint Meetings**
 * [Daily Scrum](https://github.com/AshleyVargasPace/ThesisProject/wiki/Sprint-1-Daily-Scrums)
 
 ***
 ### Sprint Alpha (10/17/18 - 11/?/18)
-* US
-* US
+* US8 - Character + Monster Sprites
+* US9 - Level Map
 
 
 ***
