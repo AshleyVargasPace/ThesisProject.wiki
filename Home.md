@@ -46,6 +46,12 @@ Discover the story of Mira and her after school activities in this classic sides
 * [Daily Scrum](https://github.com/AshleyVargasPace/ThesisProject/wiki/Sprint-1-Daily-Scrums)
 
 ***
+### Sprint Alpha (10/17/18 - 11/?/18)
+* US
+* US
+
+
+***
 
 ### Tools
 
