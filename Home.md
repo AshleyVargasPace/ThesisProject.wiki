@@ -48,6 +48,7 @@ Discover the story of Mira and her after school activities in this classic sides
 
 ***
 ### Sprint Alpha (10/17/18 - 11/5/18)
+**Sprint Goals**
 * US8 - Character + Monster Sprites
 * US9 - Level Map
 
