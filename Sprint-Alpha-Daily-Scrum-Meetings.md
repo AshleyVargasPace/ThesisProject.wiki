@@ -1,1 +1,10 @@
-.
+### 10/22/18
+What I accomplished:
+* Created the running and idle sprites for Mira.
+
+What will I do:
+* Continue to finish all of Mira's sprites.
+* Do monster sprites
+
+Obstacles:
+* I've been having trouble making time to work on the project because of exams and assignments.
