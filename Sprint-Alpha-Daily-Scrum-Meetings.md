@@ -1,6 +1,6 @@
 ### 10/22/18
 What I accomplished:
-* Created the running and idle sprites for Mira.
+* Created the running, idle, and damage sprites for Mira.
 
 What will I do:
 * Continue to finish all of Mira's sprites.
