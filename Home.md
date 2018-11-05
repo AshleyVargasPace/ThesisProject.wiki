@@ -53,6 +53,7 @@ Discover the story of Mira and her after school activities in this classic sides
 * US9 - Level Map
 
 **Sprint Meetings**
+* [Daily Scrum](https://github.com/AshleyVargasPace/ThesisProject/wiki/Sprint-Alpha-Daily-Scrum-Meetings)
 
 ***
 
