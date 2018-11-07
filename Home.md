@@ -56,6 +56,14 @@ Discover the story of Mira and her after school activities in this classic sides
 * [Daily Scrum](https://github.com/AshleyVargasPace/ThesisProject/wiki/Sprint-Alpha-Daily-Scrum-Meetings)
 
 ***
+### Sprint Beta (11/6/18 - 11/26/18)
+**Sprint Goals**
+
+
+**Sprint Meetings**
+
+
+***
 
 ### Tools
 
