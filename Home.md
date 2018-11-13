@@ -8,7 +8,7 @@ Mira's Exorcism Exercise
 
 ### Description
 
-Discover the story of Mira and her after school activities in this classic sidescroller platformer game.  
+Discover the story of Mira and her after-school activities in this classic sidescroller platformer game.  
 
 ***
 
@@ -58,7 +58,10 @@ Discover the story of Mira and her after school activities in this classic sides
 ***
 ### Sprint Beta (11/6/18 - 11/26/18)
 **Sprint Goals**
-
+* US10 - Autosave
+* US14 - Score
+* US15 - Speech Bubble
+* US16 - In-Game Level
 
 **Sprint Meetings**
 
