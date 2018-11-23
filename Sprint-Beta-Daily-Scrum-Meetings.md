@@ -1,3 +1,17 @@
+### 11/22/18
+What I accomplished:
+*Added a basic score system4
+
+What will I do:
+* Add the highscore system
+* Work on the level
+
+Obstacles:
+* I need to stop procrastinating.
+
+
+***
+
 ### 11/20/18
 What I accomplished:
 * Implemented level map screen.
