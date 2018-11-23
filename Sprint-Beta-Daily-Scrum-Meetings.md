@@ -1,6 +1,6 @@
 ### 11/22/18
 What I accomplished:
-* Added a basic score system4
+* Added a basic score system
 
 What will I do:
 * Add the highscore system
