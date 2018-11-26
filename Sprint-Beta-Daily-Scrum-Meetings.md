@@ -1,4 +1,4 @@
-### 11/24/18
+### 11/25/18
 What I accomplished:
 * Switched game from vertical to horizontal format.
 * Got rid of the mock controls because of too many issues. 
