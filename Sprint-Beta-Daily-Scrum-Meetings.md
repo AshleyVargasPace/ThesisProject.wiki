@@ -1,5 +1,20 @@
 ### 11/24/18
 What I accomplished:
+* Switched game from vertical to horizontal format.
+* Got rid of the mock controls because of too many issues. 
+
+What will I do:
+* Add the highscore system
+* Work on the level
+
+Obstacles:
+* The mock controls were causing the game to be really buggy so I had to, unfortunately, take them out.
+
+
+***
+
+### 11/24/18
+What I accomplished:
 * Added camera that follows player
 
 What will I do:
