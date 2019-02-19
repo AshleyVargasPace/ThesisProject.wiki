@@ -68,6 +68,11 @@ Discover the story of Mira and her after-school activities in this classic sides
 
 ***
 
+Restart game's development for PC platform
+***
+### Sprint Alpha ( 2/18/19 - )
+
+
 ### Tools
 
 * [Game Maker Studio 1.4](https://www.yoyogames.com/gamemaker)
