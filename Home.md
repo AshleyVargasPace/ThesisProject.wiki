@@ -78,3 +78,4 @@ Restart game's development for PC platform
 * [Game Maker Studio 1.4](https://www.yoyogames.com/gamemaker)
 * [Paint Tool Sai 2](https://www.systemax.jp/en/sai/)
 * [Photoshop CS6](https://www.adobe.com/products/photoshop.html)
+* [BeepBox](https://beepbox.co/#6n31s0kbl00e03t7m0a7g0fj7i0r1o3210T0w1f1d1c0h0v0T0w1f1d1c0h0v0T0w1f1d1c0h0v0T2w1d1v0b4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4p16000000)
