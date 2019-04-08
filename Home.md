@@ -71,7 +71,14 @@ Discover the story of Mira and her after-school activities in this classic sides
 Restart game's development for PC platform
 ***
 ### Sprint Alpha ( 2/18/19 - 4/1/19 )
+* Menu Icons
+* World Map Movement
 
+***
+### Sprint Beta
+* Cutscene drawings
+* Screen transitions
+* Gameplay
 
 ### Tools
 
