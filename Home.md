@@ -92,6 +92,8 @@ Restart game's development for PC platform
 ### Sprint Completion (4/29/19-5/6/19)
 * Fixed little bugs such as Mira getting stuck in wall
 
+***
+
 ### Tools
 
 * [Game Maker Studio 1.4](https://www.yoyogames.com/gamemaker)
