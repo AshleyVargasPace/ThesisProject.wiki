@@ -1,5 +1,5 @@
 ###  App Name 
-Mira's Ghost Cleansing Excercise
+Mira's Ghost Cleansing Services
 
 ![Logo](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/89184218-a5a8-4bd2-b48e-18c6ad86d1ff/dd5bb4h-f643e085-5793-4106-9955-5ba0e766bcb7.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzg5MTg0MjE4LWE1YTgtNGJkMi1iNDhlLTE4YzZhZDg2ZDFmZlwvZGQ1YmI0aC1mNjQzZTA4NS01NzkzLTQxMDYtOTk1NS01YmEwZTc2NmJjYjcucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ptw4uJfiyTjR8notrMimafrgMhGAUIBAIcYJxyDdpcI)
 
